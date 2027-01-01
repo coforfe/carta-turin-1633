@@ -13,6 +13,7 @@
 | **Sure with the published key** | 31 (52.5%) |
 | **With inferred sign matches** | 40 (67.7%) |
 | **With the words of the clear copy of the time** | 59 (100%) |
+| **Cyphersolver notice** | [#5956](https://github.com/dbourdeau/cyphersolver/issues/5956) |
 
 ## What it says
 

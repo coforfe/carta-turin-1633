@@ -13,6 +13,7 @@
 | **Seguras con la clave publicada** | 31 (52,5 %) |
 | **Con correspondencias de signos inferidas** | 40 (67,7 %) |
 | **Con las palabras de la copia en claro de la época** | 59 (100 %) |
+| **Aviso en Cyphersolver** | [#5956](https://github.com/dbourdeau/cyphersolver/issues/5956) |
 
 ## Lo que dice
 
