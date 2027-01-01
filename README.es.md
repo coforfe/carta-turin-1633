@@ -34,7 +34,8 @@
 
 **Inferido** (con su motivo):
 - 9 palabras más salen si se acepta que siete signos especiales de nuestra copia son los que Vander Galien llama Xeq (a), Darc (p), DEL (n), mbar (r), Lloop (a), n4 (c) y Vbig (nulo). Su valor da la palabra de la 183, pero no hemos visto sus imágenes (`transcripcion/correspondencias.tsv`).
-- Valores que no están en la clave publicada y que da la 183: 108 = Rey, 146 = señor Cardenal, 36 = necesario, 17 = l, 4r = en, tar = xa, tel = se, ir = fi, m = r, β = n, θ = f, pa = la y tun = ru. Varios siguen el patrón de la clave (*tar* = xa como *ter* = xe; *ir* = fi como *er* = fe; *tun* = ru como *tan* = ra).
+- Valores que no están en la clave que usamos (`4401`) y que da la 183: 146 = señor Cardenal, 36 = necesario, 17 = l, 4r = en, tar = xa, tel = se, m = r, β = n, θ = f y pa = la. Varios siguen el patrón de la clave (*tar* = xa como *ter* = xe). **Corrección (1-1-2027, aviso #5956):** otros tres que dábamos como nuevos ya están en otras claves de la misma carpeta de Cyphersolver: 108 = rey (`4403`, `5484`), ir = fi (`5484`) y tun = ru (`4399`, `4402`, `4403`). Lo comprobamos en sus `key.json`.
+- **El 17.** En las claves `4402`, `4403` y `5484` el 17 vale *v*, y allí *l* es el 13. Aquí sale dos veces, las dos en «he 17» = *del* («del S[eño]r Card[ena]l», «afloxan del partido»). Quizá el signo es un 13 y lo copiamos mal. Falta volver a mirarlo en la imagen.
 - Dos deslices del que cifró: «Madana» (*ad* = na) por «Madama», y «tato», sin la n, por «tanto». La 183 además añade un «el» (*el tanto ruido*) que no está en la cifra.
 - La fecha, 1633, es la de PARES y la del contexto: la hoja no lleva fecha. Si es así, la clave «de 1634» ya se usaba en 1633, en una carta que llegó de Turín y se archivó con la correspondencia de Francisco de Melo, embajador extraordinario en Génova.
 

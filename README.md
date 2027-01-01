@@ -34,7 +34,8 @@
 
 **Inferred** (with the reason):
 - 9 more words read if seven special signs of our copy are the ones Vander Galien calls Xeq (a), Darc (p), DEL (n), mbar (r), Lloop (a), n4 (c) and Vbig (null). Their values give the words of 183, but we have not seen his images (`transcripcion/correspondencias.tsv`).
-- Values not in the published key, given by 183: 108 = Rey, 146 = señor Cardenal, 36 = necesario, 17 = l, 4r = en, tar = xa, tel = se, ir = fi, m = r, β = n, θ = f, pa = la and tun = ru. Several follow the key's pattern (*tar* = xa like *ter* = xe; *ir* = fi like *er* = fe; *tun* = ru like *tan* = ra).
+- Values not in the key we used (`4401`), given by 183: 146 = señor Cardenal, 36 = necesario, 17 = l, 4r = en, tar = xa, tel = se, m = r, β = n, θ = f and pa = la. Several follow the key's pattern (*tar* = xa like *ter* = xe). **Correction (1 January 2027, issue #5956):** three more that we gave as new are already in other keys of the same Cyphersolver folder: 108 = rey (`4403`, `5484`), ir = fi (`5484`) and tun = ru (`4399`, `4402`, `4403`). We checked them in their `key.json` files.
+- **Sign 17.** In keys `4402`, `4403` and `5484`, 17 is *v*, and *l* is 13. Here it occurs twice, both times in "he 17" = *del* ("del S[eño]r Card[ena]l", "afloxan del partido"). The sign may be a 13 that we miscopied. It still has to be checked on the image.
 - Two slips by the encipherer: "Madana" (*ad* = na) for "Madama", and "tato", without the n, for "tanto". The clear copy also adds an "el" (*el tanto ruido*) that is not in the cipher.
 - The date, 1633, comes from PARES and from the context; the leaf itself is undated. If it is right, the "1634" key was already in use in 1633, in a letter that came from Turin and was filed with the correspondence of Francisco de Melo, ambassador extraordinary in Genoa.
 
