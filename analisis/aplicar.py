@@ -18,7 +18,7 @@ def correspondencias():
     f = RAIZ / "transcripcion/correspondencias.tsv"
     if not f.exists():
         return {}
-    filas = [l.split("\t") for l in f.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("#")]
+    filas = [l.split("\t") for l in f.read_text(encoding="utf-8").splitlines() if l.strip() and not l.startswith("# ")]  # «#» solo es el signo
     return {a: b for a, b, *_ in filas[1:]}
 
 

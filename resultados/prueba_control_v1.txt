@@ -1,0 +1,12 @@
+Prueba 1: clave de 1634 (Vander Galien, key.json, commit af488f1), sin cambios, sobre transcripcion/cifra_v1.txt, renglones 01-08.
+Grupos: 129; con el mismo nombre en la clave: 85. Claro de la 183 normalizado: 239 letras; salida de la clave: 167 letras.
+Parecido real: 0.803
+200 claves barajadas (semilla 1633): mediana 0.213, máxima 0.353; iguales o mayores que la real: 0
+Control negativo 2 (salida real frente a Doria 1585, 239 letras): 0.315
+Resultado: PASA
+
+Salida normalizada:
+elreidefranciaesritomadanarestopenbenileondelocefrancesestatoidosienoesdetodopbtocietonodendemaloporloentidenbecindadepormantenerdecionloslidosconlabenidadelondepatido
+
+Claro normalizado:
+elreidefranciaescritoamadamaqbeprestopensabaelentraliondeloacenfranceseseltantorbidosibienoesdetodopbntociertonodexandeafirmarloporloqentiendensernecesolabecindadesbreiparamantenerendebocionlosaliadosqconlabenidadelsrcardlafloxandelpartido

@@ -1,5 +1,5 @@
 """Prueba 1 del protocolo (resultados/protocolo.md): la clave de 1634 publicada, sin cambios, sobre la copia de la cifra,
-frente al claro de la 3591,183.
+frente al claro de la 3591,183 (claro_183_VER.txt si existe; si no, la v1).
 
 Medida: parecido de difflib entre la salida normalizada de la clave y el claro normalizado (renglones 01-08; el encabezamiento no,
 porque la 183 lleva otro título). Control negativo 1: 200 claves con los valores barajados entre sus signos (semilla 1633).
@@ -32,7 +32,7 @@ def parecido(a, b):
 
 
 cuerpo = [g for k, gs in aplicar.lineas(RAIZ / f"transcripcion/cifra_{VER}.txt") if k.isdigit() for g in gs]
-claro = norm(" ".join(l.split(":", 1)[1] for l in (RAIZ / "transcripcion/claro_183_v1.txt").read_text(encoding="utf-8").splitlines()
+claro = norm(" ".join(l.split(":", 1)[1] for l in (RAIZ / f"transcripcion/claro_183_{VER}.txt" if (RAIZ / f"transcripcion/claro_183_{VER}.txt").exists() else RAIZ / "transcripcion/claro_183_v1.txt").read_text(encoding="utf-8").splitlines()
                       if ":" in l and not l.startswith("#") and l.split(":", 1)[0].strip().isdigit()).replace("?", ""))
 
 

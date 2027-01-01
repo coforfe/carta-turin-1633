@@ -1,0 +1,24 @@
+Recuento de palabras cifradas, renglones 01-08 de la 181,2, copia v2. Porcentajes truncados.
+Palabras cifradas: 59 (56 unidades; «Rey de Francia» y «Señor Cardenal» son un solo grupo cada una).
+(a) seguras con la clave de 1634 tal como está publicada: 31 de 59 (52.5 %)
+(b) seguras también con las correspondencias inferidas de signos especiales: 40 de 59 (67.7 %)
+
+No seguras en (b):
+    hueco: 01 escrito <- ec nt? tin xor = es c ri to
+    no coincide: 01 Madama <- ab ha ad = ma da na
+    no coincide: 03 tanto <- xar xor = ta to
+    hueco: 03 ruydo <- tun? 18 ho = ? y do
+    hueco: 04 punto <- 50 β xor = pu ? to
+    hueco: 04 dexan <- he tar p = de ? n
+    hueco: 04 afirmarlo <- # ir m~ ab m pon = a ? r ma ? lo
+    hueco: 05 entienden <- 42 xir 4r? he p = en ti ? de n
+    hueco: 05 ser <- tel m~ = ? r
+    hueco: 05 necesario <- 36? = ?
+    hueco: 05 la <- pa = ?
+    hueco: 06 Rey <- 108 = ?
+    hueco: 06 para <- ay? # = par a
+    hueco: 06 en <- 4r? = ?
+    hueco: 07 del <- he 17 = de ?
+    hueco: 07 Señor Cardenal <- 146 = ?
+    hueco: 08 afloxan <- # θ? pon tar p = a ? lo ? n
+    hueco: 08 del <- he 17 = de ?
